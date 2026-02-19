@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>דף צביעה להורדה | @your_instagram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="insta-handle">@your_instagram</p>
+      <h1>דפי צביעה איכותיים להורדה בחינם</h1>
+      <p>
+        מתאים לילדים, לגני ילדים ולהורים שרוצים רגע של שקט יצירתי. השאירו פרטים
+        כדי לקבל עדכונים על ערכת הצביעה המלאה שעולה בקרוב.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#downloads">להורדה עכשיו</a>
+        <a class="btn btn-secondary" href="#lead-form">השארת פרטים</a>
+      </div>
+      <div class="visitor-counter" aria-live="polite">
+        <strong id="visit-count">0</strong>
+        כניסות לדף
+      </div>
+    </header>
+
+    <main>
+      <section id="downloads" class="card">
+        <div class="card-header">
+          <h2>דפי צביעה להורדה</h2>
+          <p>
+            העלו קבצי PDF או תמונות לדוגמא והם יופיעו מיידית להורדה עבור המבקרים.
+          </p>
+        </div>
+
+        <div class="uploader">
+          <label for="file-input" class="btn btn-upload">העלאת דפי צביעה</label>
+          <input id="file-input" type="file" multiple accept=".pdf,image/*" />
+          <small>הקבצים נשמרים בדפדפן הנוכחי (ללא שרת).</small>
+        </div>
+
+        <ul id="downloads-list" class="downloads-list"></ul>
+      </section>
+
+      <section id="lead-form" class="card">
+        <div class="card-header">
+          <h2>מעוניינים בערכה המלאה?</h2>
+          <p>השאירו פרטים ואחזור אליכם עם ההשקה והמחיר המיוחד לעוקבים.</p>
+        </div>
+
+        <form id="interest-form" novalidate>
+          <label>
+            שם מלא
+            <input type="text" name="fullName" required placeholder="לדוגמה: יעל כהן" />
+          </label>
+
+          <label>
+            טלפון
+            <input type="tel" name="phone" required placeholder="050-0000000" />
+          </label>
+
+          <label>
+            אימייל (לא חובה)
+            <input type="email" name="email" placeholder="name@email.com" />
+          </label>
+
+          <label>
+            למי הערכה מתאימה?
+            <select name="segment" required>
+              <option value="">בחירה</option>
+              <option value="parents">הורים לילדים</option>
+              <option value="kindergarten">גננות/מסגרות</option>
+              <option value="therapy">מטפלות/מטפלים</option>
+              <option value="other">אחר</option>
+            </select>
+          </label>
+
+          <button class="btn btn-primary" type="submit">שליחה</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© דף נחיתה לעוקבות אינסטגרם • ניתן לחבר לשרת/CRM בהמשך.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
