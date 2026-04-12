@@ -48,6 +48,10 @@ input {
   font: inherit;
 }
 
+#root {
+  min-height: 100vh;
+}
+
 .page-shell {
   overflow: hidden;
 }
@@ -67,7 +71,10 @@ main {
   grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
   gap: 2.5rem;
   align-items: center;
-  padding: 3.5rem max(1rem, calc((100vw - 1180px) / 2)) 2rem;
+  padding:
+    3.5rem
+    max(1rem, calc((100vw - 1180px) / 2))
+    2rem;
   overflow: clip;
 }
 

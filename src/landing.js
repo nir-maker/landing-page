@@ -134,16 +134,23 @@
     submitButton.textContent = 'שולחים...';
 
     try {
+      const requestBody = new URLSearchParams(payload);
+
       const response = await fetch(leadFormEndpoint, {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(payload),
+        body: requestBody,
       });
 
       if (!response.ok) {
         throw new Error('Request failed');
+      }
+
+      const responseText = await response.text();
+      if (responseText) {
+        const result = JSON.parse(responseText);
+        if (result.ok === false) {
+          throw new Error(result.error || 'Request failed');
+        }
       }
 
       form.reset();
